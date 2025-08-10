@@ -1,0 +1,152 @@
+ body{
+        background-color: aquamarine;
+    }
+    h1{
+        text-align: center;
+        color: #333;
+        font-family: Arial, sans-serif;
+        margin-top: 20px;
+    }
+    .cal{
+        width: 100%;
+        max-width: 350px;
+        min-width: 250px;
+        background-color: white;
+        padding: 30px;
+        text-align: center;
+        margin: 30px auto;
+        border-radius: 20px;
+        box-shadow: 0 4px 8px rgba(0, 0,0, 0.2);
+        font-family: Arial, sans-serif;
+    }
+    
+    .cal input {
+    display: none;
+}
+.display-container {
+    width: 100%;
+    max-width: 350px;
+    min-width: 200px;
+    margin: 0 auto 10px auto;
+    background: #e6e6e6;
+    border-radius: 12px;
+    border: 1px solid #555353;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    box-sizing: border-box;
+    padding: 10px 16px 10px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+#equation-line {
+    font-size: 16px;
+    color: #666;
+    text-align: left;
+    min-height: 22px;
+    word-break: break-all;
+    font-family: 'Consolas', 'Courier New', monospace;
+    opacity: 0.8;
+}
+#answer-line {
+    font-size: 32px;
+    color: #222;
+    text-align: right;
+    min-height: 36px;
+    word-break: break-all;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-weight: bold;
+}
+    .cal button{
+        font-size: 20px;
+        padding: 10px;
+        margin: 5px;
+        border-radius: 5px;
+        background-color: #e0e6ef;
+        cursor: pointer;
+        width: 18vw;
+        max-width: 53px;
+        min-width: 40px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        border: none;
+        transition: background-color 0.3s, transform 0.1s;
+        color: black;
+    }
+    .cal button#AC,
+    .cal button#equal {
+        width: calc(2 * 18vw + 10px);
+        max-width: 116px;
+        min-width: 80px;
+    }
+ @media (max-width: 500px) {
+    .cal {
+        padding: 10px;
+        min-width: 180px;
+    }
+    .cal button {
+        font-size: 16px;
+        padding: 7px;
+        min-width: 30px;
+    }
+    h1 {
+        font-size: 22px;
+    }
+    .cal button#AC,
+    .cal button#equal {
+        width: calc(2 * 18vw + 10px);
+        max-width: 100px;
+        min-width: 60px;
+    }
+ }
+    .cal button:hover{
+        background-color: #d0d6e0;
+    }
+
+
+
+    .cal button:active{
+        transform: translateY(1.5px);
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+        background-color: #c0c6d0;
+        
+    }
+
+    .cal button.up{
+        height: 40px;
+    }
+  /*CSS for AC button*/
+    .cal button#AC{
+        width: 100%;
+        background-color: #6b3c97;
+        color: white;
+    }
+    .cal button#AC:hover{
+        background-color: rgb(182, 63, 233);;
+    }
+    .cal button#AC:active{
+        background-color: rgb(143, 36, 189);
+    }
+
+
+    /*CSS for operator buttons*/
+    .cal button#operator{
+        background-color:#d26bf8;
+        color: white;
+    }
+    .cal button#operator:hover{
+        background-color: rgb(182, 63, 233);
+    }
+    .cal button#operator:active{
+        background-color: rgb(143, 36, 189);
+    }
+    /*CSS for equal button*/
+    .cal button#equal{
+        width: 100%;
+        background-color: rgb(50, 156, 120);
+        color: white;
+    }
+    .cal button#equal:hover{
+        background-color: rgb(40, 120, 90);
+    }
+    .cal button#equal:active{
+        background-color: rgb(30, 90, 70);
+    }
